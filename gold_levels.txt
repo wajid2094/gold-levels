@@ -1,18 +1,18 @@
-updated=2026.11.29 20:08
+updated=2026.11.30 00:07
 
-expiry=2026.11.30 00:08
+expiry=2026.11.30 04:07
 
 bias=NEUTRAL
 
-u1_low=3688
-u1_high=3698
-u2_low=3708
-u2_high=3718
-u3_low=3728
-u3_high=3738
-l1_low=3620
-l1_high=3630
-l2_low=3600
-l2_high=3610
-l3_low=3580
-l3_high=3590
+u1_low=3700
+u1_high=3710
+u2_low=3720
+u2_high=3730
+u3_low=3740
+u3_high=3750
+l1_low=3640
+l1_high=3650
+l2_low=3620
+l2_high=3630
+l3_low=3600
+l3_high=3610
