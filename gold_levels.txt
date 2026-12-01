@@ -1,8 +1,8 @@
-updated=2026.11.30 20:08
+updated=2026.12.01 00:07
 
-expiry=2026.12.01 00:08
+expiry=2026.12.01 04:07
 
-bias=NEUTRAL
+bias=SELL
 
 u1_low=3650
 u1_high=3660
@@ -10,9 +10,9 @@ u2_low=3680
 u2_high=3690
 u3_low=3700
 u3_high=3710
-l1_low=3605
-l1_high=3615
-l2_low=3585
-l2_high=3595
+l1_low=3600
+l1_high=3610
+l2_low=3580
+l2_high=3590
 l3_low=3560
 l3_high=3570
