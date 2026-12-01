@@ -1,8 +1,8 @@
-updated=2026.12.01 00:07
+updated=2026.12.01 04:06
 
-expiry=2026.12.01 04:07
+expiry=2026.12.01 08:06
 
-bias=SELL
+bias=NEUTRAL
 
 u1_low=3650
 u1_high=3660
