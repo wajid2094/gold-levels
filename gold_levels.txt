@@ -1,15 +1,23 @@
-updated=2026.12.05 20:06
-expiry=2026.12.06 00:06
-bias=NEUTRAL
-u1_low=3805
-u1_high=3813
-u2_low=3838
-u2_high=3846
-u3_low=3865
-u3_high=3873
+updated=2026.12.06 00:06
+
+expiry=2026.12.06 04:06
+
+bias=BUY
+
+u1_low=3810
+u1_high=3818
+
+u2_low=3840
+u2_high=3848
+
+u3_low=3870
+u3_high=3878
+
 l1_low=3770
 l1_high=3778
-l2_low=3738
-l2_high=3746
-l3_low=3696
-l3_high=3704
+
+l2_low=3728
+l2_high=3736
+
+l3_low=3684
+l3_high=3692
