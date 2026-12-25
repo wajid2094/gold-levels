@@ -1,5 +1,5 @@
-updated=2026.12.25 12:06
-expiry=2026.12.25 16:06
+updated=2026.12.25 16:06
+expiry=2026.12.25 20:06
 bias=NEUTRAL
 u1_low=3652.00
 u1_high=3660.00
